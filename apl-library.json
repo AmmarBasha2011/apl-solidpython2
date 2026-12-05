@@ -1,0 +1,20 @@
+{
+  "name": "solidpython2",
+  "package": "solidpython2",
+  "version": "1.0.0",
+  "title": "مكتبة solidpython2 — مكتبة solid2 للغة APL للغة APL",
+  "description": "مكتبة solid2 للغة APL. كلمات عربية للغة APL تلف حزمة solid2.",
+  "entry": "solidpython2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "solidpython2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "solidpython2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-solidpython2"
+}
